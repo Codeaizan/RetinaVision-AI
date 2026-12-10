@@ -1,0 +1,10 @@
+
+torch>=2.4
+numpy
+opencv-python-headless
+Pillow
+scipy
+scikit-image
+fastapi
+uvicorn
+python-multipart

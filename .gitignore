@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Clinical and benchmark data (not for public redistribution)
+new dataset/
+sample_data/
+backend/data/
+research_data/
+model_v2/research_data/
+frontend/public/samples/
+frontend/public/research_data/
+frontend/public/research_data_v2/
+.retinavision-showcase-build/
+
+# Root-level hashed build bundles
+/index-*.js
+/index-*.css
+
+# Logs
+*.log
